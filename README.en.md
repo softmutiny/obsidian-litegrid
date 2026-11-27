@@ -70,3 +70,7 @@ HTML previews run the page's own scripts inside an isolated sandbox: they cannot
 ## License
 
 [0BSD](LICENSE)
+
+## Support
+
+This project will always be free and open source. If it saved you some time, you can buy me a milk tea on [afdian](https://afdian.com/a/softmutiny) 🧋. Every bit of support goes into the next release.
