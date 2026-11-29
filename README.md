@@ -2,6 +2,10 @@
 
 **简体中文** | [English](README.en.md)
 
+<img src="assets/wechat-reward.png" align="right" width="160" alt="微信赞赏码：请作者吃个馒头吧">
+
+> 🥺 永久免费开源。帮到你的话，微信扫右边的码请作者吃个馒头，或者去 [爱发电](https://afdian.com/a/softmutiny)。
+
 **轻负担、高审美的 CSV 与 HTML 编辑器。**
 
 轻格面向喜欢安静、清晰界面的人：保留结构化编辑需要的能力，把复杂功能收进需要时才出现的菜单里，让数据自然地待在 Obsidian 中。
@@ -69,6 +73,3 @@ HTML 预览会运行页面自带的脚本，但脚本被关在隔离沙盒里：
 
 [0BSD](LICENSE)
 
-## 请作者喝杯奶茶
-
-这个项目会一直免费开源。如果它帮你省了一点时间，欢迎在 [爱发电](https://afdian.com/a/softmutiny) 请我喝杯奶茶 🧋，你的支持会变成下一个版本里修掉的 bug 和多出来的小细节。
